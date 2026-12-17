@@ -1,17 +1,15 @@
-# Quick Note Application
+Quick Note Application
 
 A simple note-taking web application built using Python Flask, SQLite, HTML, CSS and JavaScript.
 
-## Features
+Features
 
 - Create and save notes.
-- View all saved notes.
-- Display newest notes first.
-- Store notes permanently using SQLite.
-- Reject empty notes on the server.
-- Update the notes list without refreshing the page.
+- Store notes using SQLite database.
+- View previously saved notes.
+- Simple and user-friendly interface.
 
-## Technologies Used
+Technologies Used
 
 - Python
 - Flask
@@ -20,53 +18,41 @@ A simple note-taking web application built using Python Flask, SQLite, HTML, CSS
 - CSS
 - JavaScript
 
-## Installation
+Project Setup
 
-1. Clone or download this repository.
+1. Clone the repository
 
-2. Open the project folder in VS Code.
+git clone https://github.com/althahiraltasneem/quick-note-application.git
 
-3. Create a virtual environment:
+2. Open the project folder
 
-   python -m venv venv
+cd quick-note-application
 
-4. Activate the environment on Windows:
+3. Create a virtual environment
 
-   venv\Scripts\activate
+python -m venv venv
 
-5. Install Flask:
+4. Activate the virtual environment (Windows)
 
-   pip install flask
+venv\Scripts\activate
 
-## Run the Application
+5. Install dependencies
 
-Run this command:
+pip install -r requirements.txt
+
+6. Run the application
 
 python app.py
 
-Open your browser and visit:
+7. Open in browser
 
-http://127.0.0.1:5000
+Visit:
+"http://127.0.0.1:5000"
 
-The SQLite database and notes table are created automatically when the application starts.
+Application Screenshot
 
-## Project Structure
+See "screenshot.png" in this repository.
 
-notes_app/
-    app.py
-    templates/
-        index.html
-    README.md
-
-## Database
-
-SQLite stores the notes in notes.db.
-
-Each note contains:
-- id
-- text
-- created_at
-
-## Author
+Author
 
 Al Thahira Tasneem
